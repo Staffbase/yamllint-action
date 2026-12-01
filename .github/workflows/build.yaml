@@ -46,7 +46,7 @@ jobs:
         run: go build -o ./yamllint-action .
 
       - name: SonarCloud Scan
-        uses: SonarSource/sonarqube-scan-action@59202af334b4ba7b5db01b701b8e79f8b3bef0f4 # v8.5.0
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONARCLOUD_TOKEN }}
@@ -102,7 +102,7 @@ jobs:
   dependabot-automerge:
     name: Auto Merge (Dependabot)
     needs: [test, push]
-    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@e34b2accb1b680216761fee50c88cf606c9da66a # v20.3.0
+    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@a271df8f463275a954a6e73cf3570cb4e2a874a2 # v20.5.0
     with:
       update-types: major,minor,patch
     secrets:
