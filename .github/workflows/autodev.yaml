@@ -9,7 +9,7 @@ on:
 
 jobs:
   autodev:
-    uses: Staffbase/gha-workflows/.github/workflows/template_autodev.yml@a271df8f463275a954a6e73cf3570cb4e2a874a2 # v20.5.0
+    uses: Staffbase/gha-workflows/.github/workflows/template_autodev.yml@dd390f98086421acec3b7e3eb5b2508c4072cfc2 # v20.6.0
     with:
       labels: true
     secrets:
