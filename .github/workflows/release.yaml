@@ -8,7 +8,7 @@ on:
 
 jobs:
   release:
-    uses: Staffbase/gha-workflows/.github/workflows/template_release_drafter.yml@dd390f98086421acec3b7e3eb5b2508c4072cfc2 # v20.6.0
+    uses: Staffbase/gha-workflows/.github/workflows/template_release_drafter.yml@9c065e1c4854b7062984b8bbe102c6b195baa540 # v20.7.0
     secrets:
       client_id: ${{ vars.STAFFBASE_ACTIONS_CLIENT_ID }}
       private_key: ${{ secrets.STAFFBASE_ACTIONS_PRIVATE_KEY }}
