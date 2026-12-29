@@ -33,7 +33,7 @@ jobs:
           go-version-file: "go.mod"
 
       - name: Lint
-        uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           version: latest
 
@@ -96,7 +96,7 @@ jobs:
   dependabot-automerge:
     name: Auto Merge (Dependabot)
     needs: [test, push]
-    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@9c065e1c4854b7062984b8bbe102c6b195baa540 # v20.7.0
+    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@ce2265959db16544b074bd89b18cd7ec9110da8b # v21.0.0
     with:
       update-types: major,minor,patch
     secrets:
